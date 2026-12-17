@@ -1,0 +1,6 @@
+1.1.0
+build_date=2026-12-16
+worker_protocol=hfss-worker/1
+base_package=HFSS-LAN-Worker-Windows-x64 (2026-11-02)
+description=Generic Windows x64 HFSS LAN direct worker distribution
+notes=1.1.0: hard max_concurrent_jobs gate, disk space guard (warn/min_accept/emergency + HTTP 507), enriched /v1/health telemetry, per-job isolated temp + PID-aware AEDT temp auto-cleanup, unacked terminal job TTL, log & record rotation, one-click Install-Worker + in-place Upgrade-Worker + Build-Release

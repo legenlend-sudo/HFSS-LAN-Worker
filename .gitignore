@@ -1,0 +1,22 @@
+# Runtime state, secrets, certificates, and logs
+state/
+bridge-connection/
+backups/
+
+# Machine-specific config
+config/deployment.json
+config/worker.json
+config/Caddyfile
+fleet-defaults.json
+
+# Embedded runtimes and build artifacts
+runtime/
+bin/
+dist/
+SHA256SUMS.txt
+*.zip
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/

@@ -1,0 +1,25 @@
+{
+  "package": {
+    "name": "HFSS-LAN-Worker",
+    "version": "1.1.0",
+    "build_date": "2026-12-16",
+    "protocol": "hfss-worker/1",
+    "target": "Windows x64",
+    "base_package": "HFSS-LAN-Worker-Windows-x64 (2026-11-02)",
+    "notes": "Generic distribution: no state, tokens, certificates or machine-specific deployment.json are included. 1.1.0 adds hard concurrency limits (max_concurrent_jobs), disk-space admission guard and emergency reclamation (HTTP 507 + /v1/health telemetry), per-job temp isolation and PID-aware AEDT temp auto-cleanup, unacked job TTL and record/log rotation, plus one-click offline Install-Worker, in-place Upgrade-Worker, and Build-Release."
+  },
+  "caddy": {
+    "version": "2.11.7",
+    "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.7/caddy_2.11.7_windows_amd64.zip",
+    "sha256": "0a1edc0b799512051c57071ce0e798d3f2cf67dc98171366f1d2b326072e3b06",
+    "checksum_source": "https://github.com/caddyserver/caddy/releases/download/v2.11.7/caddy_2.11.7_checksums.txt",
+    "official_checksum_verified": true,
+    "official_checksum_algorithm": "sha512"
+  },
+  "python": {
+    "version": "3.14.4",
+    "url": "https://www.python.org/ftp/python/3.14.4/python-3.14.4-embed-amd64.zip",
+    "sha256": "cda80a9b1e75c0f1b4f9872ca1b417f0d19bce32facc811aea9180e70fad5fb9",
+    "official_https_download": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "worker_id": "hfss-lan-XX",
+  "lan_ip": "192.168.1.20",
+  "bridge_ip": "192.168.1.10",
+  "https_port": 8443,
+  "http_port": 8791,
+  "aedt_version": "252",
+  "aedt_root": "C:\\Program Files\\ANSYS Inc\\v252\\AnsysEM",
+  "task_python": "",
+  "max_concurrent_jobs": 1,
+  "min_free_gb": 20,
+  "warn_free_gb": 50,
+  "emergency_free_gb": 5,
+  "unacked_ttl_hours": 48,
+  "max_records": 2000,
+  "aedt_temp_dir": ""
+}
